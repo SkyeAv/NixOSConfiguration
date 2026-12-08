@@ -42,7 +42,6 @@
       };
       wireplumber.enable = true;
       pulse.enable = true;
-      jack.enable = true;
     };
     # Touchpad support
     libinput.enable = true;
@@ -56,13 +55,6 @@
     asusd.enable = true;
     supergfxd.enable = true;
     fstrim.enable = true;
-    # Fcrontab
-    fcron = {
-      enable = true;
-      systab = ''
-        # PLACEHOLDER UNTIL HOME SERVER SETUP
-      '';
-    };
     # SSH
     openssh = {
       enable = true;

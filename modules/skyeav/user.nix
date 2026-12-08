@@ -12,7 +12,6 @@
     # Group configuration
     extraGroups = [
       "networkmanager"
-      "comfyui"
       "ydotool"
       "render"
       "podman"
@@ -34,16 +33,13 @@
       cudaPackages.cudatoolkit
       kdePackages.libkscreen
       yaml-language-server
-      nvtopPackages.nvidia
       kdePackages.kzones
       bitwarden-desktop
       telegram-desktop
       llama-cpp-vulkan
-      google-cloud-sdk
-      elmPackages.elm
       cloudflare-warp
-      signal-desktop
       podman-compose
+      pipewire.jack
       golangci-lint
       rust-analyzer
       wl-clipboard
@@ -57,6 +53,7 @@
       pavucontrol
       cloudflared
       easyeffects
+      tor-browser
       dosfstools
       alsa-utils
       postgresql
@@ -65,25 +62,19 @@
       fastfetch
       xdg-utils
       libnotify
-      # azure-cli BROKEN BC OF FABRIC
       worktrunk
       opentofu
       ast-grep
-      graphviz
-      qpwgraph
       mangohud
       usbutils
       pciutils
       nix-diff
       qrencode
-      openscad
       gofumpt
       zoom-us
-      ntfy-sh
       gnumake
       ripgrep
       vesktop
-      pyright
       awscli2
       ghstack
       lutris
@@ -96,7 +87,6 @@
       rustup
       drawio
       flyctl
-      gephi
       aria2
       gopls
       mixxx
@@ -108,8 +98,8 @@
       ninja
       wtype
       procs
+      nvtop
       scdl
-      ruff
       file
       htop
       curl
@@ -138,7 +128,6 @@
       lua
       lz4
       jdk
-      yed
       fd
       jq
       go
