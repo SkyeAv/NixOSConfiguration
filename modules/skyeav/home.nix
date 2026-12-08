@@ -34,15 +34,15 @@
           # Zsh aliases
           shellAliases = {
             amphetamine = ''systemd-inhibit --what=idle:sleep --why="amphetamine" sleep infinity'';
+            pi = "npm i --ignore-scripts @earendil-works/pi-coding-agent@latest && npx pi";
+            router = ''npm i 9router@latest && tmux new -ds "cmd/9router" "npx 9router"'';
             gateway-hypatia = "ssh -J sgoetz@gateway.systemsbiology.net sgoetz@hypatia";
             gateway = "ssh -J sgoetz@gateway.systemsbiology.net sgoetz@wenceslaus";
             rebuild = "sudo nixos-rebuild switch --flake /etc/nixos#skyeav";
-            router = ''tmux new -ds "cmd/9router" "npx 9router"'';
             wenceslaus = "ssh sgoetz@wenceslaus";
             ht1 = "ssh goetzs@ht1.renci.org";
             hypatia = "ssh sgoetz@hypatia";
             zed = "zeditor";
-            pi = "npx pi";
             ps = "procs";
             top = "htop";
             du = "dust";
