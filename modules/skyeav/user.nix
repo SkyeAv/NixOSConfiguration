@@ -25,6 +25,17 @@
     autoSubUidGidRange = true;
     # User package configuration
     packages = with pkgs; [
+      # General coding-agent inspection, analysis, and validation tools
+      delta
+      hyperfine
+      pyright
+      qsv
+      ruff
+      sd
+      shellcheck
+      shfmt
+      sqlite
+      tokei
       inputs.agent-of-empires.packages.${pkgs.stdenv.hostPlatform.system}.aoe-with-web
       beamMinimal28Packages.elixir_1_19
       beamMinimal28Packages.elixir-ls
